@@ -5,8 +5,6 @@ CodeCrafts brand voice, generates a matching image with the real CodeCrafts logo
 and asks a human to approve by email. Nothing is added to the publishing calendar until
 the human replies APPROVE.
 
-Demo video (2 minutes): [PASTE YOUTUBE UNLISTED OR GOOGLE DRIVE LINK]
-
 ## Why CodeCrafts
 
 CodeCrafts is a web development agency I started building as I learned WordPress, WooCommerce, React, Next.js, GSAP, and bug fixing. It was not an established business, it was an attempt to start freelancing or an online business.. I started an Instagram page for
