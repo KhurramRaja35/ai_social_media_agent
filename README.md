@@ -96,7 +96,18 @@ the end, and 5 to 8 hashtags on Instagram.
 Run `uv run python main.py --evaluate`. Results are in `evals/evaluation_results.csv` and
 `evals/summary.md`. A draft passes only if all checks pass, including the tone judge.
 
-[PASTE THE CONTENT OF evals/summary.md HERE]
+| Stage | Passed | Total | Pass rate |
+|---|---:|---:|---:|
+| First attempt | 20 | 30 | 66.7% |
+| After one correction | 24 | 30 | 80.0% |
+
+| Platform | First attempt | After correction |
+|---|---:|---:|
+| linkedin | 7/10 | 8/10 |
+| x | 8/10 | 10/10 |
+| instagram | 5/10 | 6/10 |
+
+First attempt failures by check: dash 10, other 10
 
 The first-attempt rate shows how good the prompt is. The after-correction rate shows what the
 correction step adds. Failures from the first attempt are listed per check in the summary.
