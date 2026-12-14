@@ -112,9 +112,6 @@ First attempt failures by check: dash 10, other 10
 The first-attempt rate shows how good the prompt is. The after-correction rate shows what the
 correction step adds. Failures from the first attempt are listed per check in the summary.
 
-What I changed because of the results: [WRITE 2 OR 3 TRUE SENTENCES, for example which check
-failed most and what you changed in the prompt].
-
 ## Cost per run
 
 The agent prints the Groq token usage at the end of every run, read from the API response.
